@@ -1,0 +1,10 @@
+# 本地密钥与模型参数：绝不提交
+.env
+*.env
+!.env.example
+*.log
+__pycache__/
+node_modules/
+dist/
+experiments/*.json
+.DS_Store
